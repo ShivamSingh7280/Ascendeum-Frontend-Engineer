@@ -1,0 +1,20 @@
+.gameContainer {
+	padding: 1rem 1.5rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+}
+
+.gameBoard {
+	width: 90%;
+	height: 300px;
+	border: 1px solid #000;
+}
+
+.redBox {
+	display: none;
+	width: 1rem;
+	height: 1rem;
+	background-color: red;
+}

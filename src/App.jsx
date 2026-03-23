@@ -1,10 +1,13 @@
-import './App.css'
+import './App.css';
+
+// components:
+import BoxHunt from './features/BoxHunt'
 
 function App() {
 
   return (
     <div className="app">
-      App
+      <BoxHunt />
     </div>
   )
 }

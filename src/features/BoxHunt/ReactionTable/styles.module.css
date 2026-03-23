@@ -1,0 +1,30 @@
+.reactionTableContainer {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 2rem;
+	border: 1px solid #000;
+	width: 100%;
+	padding: 1rem 0;
+}
+
+.clickNumber {
+	padding: 1rem;
+	border: 1px solid #000;
+}
+
+.reactionTime {
+	padding: 1rem;
+	border: 1px solid #000;
+}
+
+.tableRowContainer {
+	display: flex;
+	flex-direction: column;
+}
+
+.row {
+	border: 1px solid #000;
+	padding: 1rem;
+	text-align: center;
+}

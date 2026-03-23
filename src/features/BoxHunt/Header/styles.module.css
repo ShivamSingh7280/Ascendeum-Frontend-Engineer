@@ -1,0 +1,18 @@
+.headerContainer {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1rem;
+	border: 1px solid #000;
+	padding: 1.5rem 0;
+	width: 100%;
+}
+
+.inputBar {
+	padding: 5px;
+	width: 3rem;
+}
+
+.btn {
+	padding: 5px;
+}
